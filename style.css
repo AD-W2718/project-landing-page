@@ -1,11 +1,14 @@
-body{
+*{
 margin: 0;
 padding: 0;
-display: flex;
-flex-direction: column; 
 box-sizing: border-box;
 }
 
+body{
+display: flex;
+flex-direction: column; 
+}
+/* Header-section */
 .header{
     background: #1f2937;
     
@@ -17,7 +20,7 @@ box-sizing: border-box;
     flex-direction: row;
     justify-content: space-between;
     align-content: center;
-    padding-bottom: 60px;
+    padding: 20px 0 60px 0;
 }
 
 .header-logo{
@@ -37,7 +40,7 @@ box-sizing: border-box;
     text-decoration: none;
     color: #e5e7eb;  
 } 
-
+/* Main-contene-section */
 .main-content{
     background: #1f2937;
 }
@@ -54,7 +57,7 @@ box-sizing: border-box;
 .content-card{
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    /* justify-content: space-between; */
     flex: 1;    
 } 
 
@@ -82,15 +85,99 @@ box-sizing: border-box;
     border-radius: 10px;
     cursor: pointer;
     border: none;
+    margin-top: 10px;
+}
+/* Info-content section */
+.info-content-wraper{
+    display: flex;
+    flex-direction: column;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.info-content-wraper h2{
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: center;
+    padding: 30px;
+}
+
+.info-cards-wrap{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.card p{
+    width: 150px;
+    text-align: center;
 }
 
 .img-wrap img{
     max-height: 300px;
     display: block;
+    ;
 }
 
 .info-content img{
     width: 150px;
     height: 150px;
-    object-fit: cover
+    object-fit: cover;
+    border-radius: 10%;
+    border: solid 5px #3882f6;
 } 
+/* Article section */
+.article{
+    background:#e5e7eb;
+}
+
+.article-wraper{
+    width: 1000px;
+    margin: 60px auto;
+}
+.h-article{
+    font-size: 36px;
+    font-weight: 300px;
+    color: #1f2937;
+    margin-bottom: 20px;
+}
+
+.p-article{
+    font-size: 24px;
+    text-align: end;
+    font-weight: 900;
+    color: #1f2937; 
+}
+
+/* Cta - section */
+.cta-in-wrap{
+    width: 1000px;
+    margin: 60px auto;
+    background: #3882f6;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    border-radius: 10px;
+}
+.cta-text-wrap{
+    color: #e5e7eb;
+}
+.cta-in-wrap button{
+    color: #e5e7eb;
+    background: #3882f6;
+    border: solid 4px #e5e7eb;
+    padding: 10px;
+    font-weight: 900;
+    border-radius: 10px;
+}
+
+/* footer sectiojn */
+.footer{
+    background: #000;
+    background: #1f2937;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 30px;   
+}
